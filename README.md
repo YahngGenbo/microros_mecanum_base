@@ -1,35 +1,4 @@
-## 📋 目录
-1. [环境准备](#环境准备)
-2. [安装 ESP32 开发环境](#安装-esp32-开发环境)
-3. [安装 micro_ros_arduino 库](#安装-micro_ros_arduino-库)
-4. [Micro-ROS Agent 配置](#micro-ros-agent-配置)
-5. [第一个程序：Publisher](#第一个程序publisher)
-6. [Subscriber 示例](#subscriber-示例)
-7. [常见问题排查](#常见问题排查)
-
----
-
-## 环境准备
-
-### 硬件清单
-| 硬件 | 说明 |
-|------|------|
-| ESP32-S3 开发板 | 推荐 DevKitC-1，带 USB OTG |
-| USB-C 数据线 | 能传数据的，不是仅充电线 |
-| LED（可选） | 用于状态指示 |
-
-### 软件版本要求
-| 软件 | 版本 | 备注 |
-|------|------|------|
-| Arduino IDE | ≥ 2.0 | 或 VS Code + PlatformIO |
-| ESP32 Board Package | **2.0.11** | ⚠️ 不要用 3.x！ |
-| micro_ros_arduino | humble 分支 | 必须 Git 克隆完整版 |
-| ROS2 | Humble | Ubuntu 22.04 |
-| micro-ROS Agent | humble | 通过 Snap 安装 |
-
----
-
-# ESP32-S3 机器人控制器 · 使用文档
+# ESP32-S3 机器人控制器
 
 > 适用固件版本：`v1.0.0`
 > 已验证环境：Arduino IDE 2.x + esp32 core **2.0.11** + micro_ros_arduino **2.0.8-humble** + ROS 2 **Humble**
