@@ -9,7 +9,6 @@
 
 固件是标准 Arduino IDE 工程，全部源码位于 [`firmware/ESP32S3_Robot/`](firmware/ESP32S3_Robot)，配置集中在 `config.h`。
 
-> **这台机器会动。** 首次上电前请先阅读[完整使用文档](docs/manual.md)的接线与安全章节，并将车轮架空。
 
 ## 功能亮点
 
